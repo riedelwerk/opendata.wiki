@@ -8,6 +8,7 @@ Link: https://github.com/opendata-stuttgart/meta/wiki/OK-Lab-Stuttgart-Hardware-
 
 ### 2. Rasperry Pi (2) kaufen, installieren und zum Laufen bringen
 Link/ Erklärung: http://seeholzer.net/raspberry-pi-via-mac-os-x-aufsetzen/
-a. im ShackSpace 32 EUR - 2 EUR Münzen mitbringen
-b. Download des Linux --> http://www.raspberrypi.org/downloads
-c. 
+
+1. im ShackSpace 32 EUR - 2 EUR Münzen mitbringen
+1. Download des Linux --> http://www.raspberrypi.org/downloads
+1.  
