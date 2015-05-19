@@ -7,5 +7,7 @@ Am 19.5. war die erste Besprechung. Grobe Planung, Beschaffung der Hardware, Mö
 Link: https://github.com/opendata-stuttgart/meta/wiki/OK-Lab-Stuttgart-Hardware-Meeting---Mai-2015
 
 ### 2. Rasperry Pi (2) kaufen, installieren und zum Laufen bringen
+Link/ Erklärung: http://seeholzer.net/raspberry-pi-via-mac-os-x-aufsetzen/
 a. im ShackSpace 32 EUR - 2 EUR Münzen mitbringen
-b. Download 
+b. Download des Linux --> http://www.raspberrypi.org/downloads
+c. 
