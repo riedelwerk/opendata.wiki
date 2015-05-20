@@ -6,6 +6,8 @@ Am 19.5. war die erste Besprechung. Grobe Planung, Beschaffung der Hardware, Mö
 
 Link: https://github.com/opendata-stuttgart/meta/wiki/OK-Lab-Stuttgart-Hardware-Meeting---Mai-2015
 
+Weiter unter: feinstaub - 
+
 ### 2. Rasperry Pi (2) kaufen, installieren und zum Laufen bringen
 Link/ Erklärung:
 http://seeholzer.net/raspberry-pi-via-mac-os-x-aufsetzen/
