@@ -10,8 +10,6 @@ Weiter unter: feinstaub - https://github.com/riedelwerk/opendata/wiki/feinstaub
 
 
 ### 2. Rasperry Pi (2) kaufen, installieren und zum Laufen bringen
-Link/ Erklärung:
-http://seeholzer.net/raspberry-pi-via-mac-os-x-aufsetzen/
 http://raspberrypiguide.de
 
 1. im ShackSpace 32 EUR - 2 EUR Münzen mitbringen
