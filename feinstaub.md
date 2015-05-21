@@ -5,3 +5,8 @@ Hier ein paar interessante Links:
 http://www.kit.edu/kit/pi_2014_15176.php
 http://www.eskp.de/feinstaub-mit-dem-smartphone-messen/
 http://www.camfil.de/FileArchive/Product%20Detailed%20Info/Product%20catalogue/Product%20catalog_DE.pdf
+
+
+21.5. im ShackSpace
+Es wird ein Teil geben, damit die Hardware läuft. Dann kommt das Thema - was machen wir daraus. 
+Nächste Woche gibt es das Treffen in der Bücherei, wo über die Finanzierung, die Planung und das Drumherum gesprochen wird. 
