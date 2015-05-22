@@ -15,6 +15,7 @@ Es wird ein Teil geben, damit die Hardware läuft. Dann kommt das Thema - was ma
 Nächste Woche gibt es das Treffen in der Bücherei, wo über die Finanzierung, die Planung und das Drumherum gesprochen wird. 
 
 
-http://luftdaten.info
+http://luftdaten.info 
+
 http://www.meetup.com/OK-Lab-Stuttgart-Meet-Up/messages/send/
 http://github.com/opendata-stuttgart
