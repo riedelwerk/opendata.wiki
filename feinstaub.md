@@ -17,4 +17,4 @@ Nächste Woche gibt es das Treffen in der Bücherei, wo über die Finanzierung, 
 
 http://luftdaten.info
 http://www.meetup.com/OK-Lab-Stuttgart-Meet-Up/messages/send/
-http:github.com/opendata-stuttgart
+http://github.com/opendata-stuttgart
