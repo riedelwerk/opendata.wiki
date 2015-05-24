@@ -22,3 +22,8 @@ http://github.com/opendata-stuttgart
 
 Link von Aandreas: http://indiaairquality.com/
 https://github.com/opendata-stuttgart/meta/issues/12#issuecomment-104941495
+
+24.5. 
+Bestellung ESP8266 - 12 und Sensor bei AliExpress bestellt
+
+
