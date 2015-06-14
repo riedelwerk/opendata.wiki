@@ -26,4 +26,7 @@ https://github.com/opendata-stuttgart/meta/issues/12#issuecomment-104941495
 24.5. 
 Bestellung ESP8266 - 12 und Sensor bei AliExpress bestellt
 
+10.6. Bestellung ESP8266 ist angekommen
+11.6. Kontaktplatine bestellt, AliExpress
+USB Versorgung im shack aus, selber bestellen?
 
